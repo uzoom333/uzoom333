@@ -36,4 +36,4 @@ Python · NumPy · SciPy · PuLP · PyTorch · OpenCV · ONNX · SQL · TypeScri
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/renato-morais-mundim-filho-88919238b/) · [Email](mailto:uzxcontato@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/renato-morais-mundim-filho-88919238b/) · [Email](mailto:applyrenato@gmail.com)
