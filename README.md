@@ -6,8 +6,11 @@ Looking for work in AI and optimization, with interest in forecasting for the fi
 ### Projects
 
 **[ABR](https://github.com/uzoom333/abr)**\
-CLI that checks soybean planting windows in Goiás using official ZARC data.
-Now adding a linear program (PuLP) for soybean and corn planting, and a RAG over public agricultural documents (hit@5 of 28/31).
+CLI and web page that check planting windows for nine crops in any Brazilian state using official ZARC data ([online](https://abr-j9f6.onrender.com)).
+Includes a linear program (PuLP) for soybean and corn planting and a RAG over public agricultural documents (hit@5 of 28/31).
+
+**[Vehicle Counting](https://github.com/uzoom333/contagem-veicular)**\
+Counts and classifies vehicles by approach in drone video, with a technical report (RF-DETR, Colab). 137 of 140 passages in the test video.
 
 **[Metro Station Mathematical Modeling](https://github.com/uzoom333/metro-station-mathematical-modeling)**\
 Award-winning undergraduate modeling idea, later rebuilt as a simulation with differential equations and SciPy.
@@ -23,7 +26,7 @@ Tested Python CLI, CS50P final project.
 
 ### Tools
 
-Python · NumPy · SciPy · PuLP · Java · Git · Linux
+Python · NumPy · SciPy · PuLP · PyTorch · Java · Git · Linux
 
 ### Contact
 
