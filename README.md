@@ -1,7 +1,7 @@
 ## Renato Morais
 
 Computer Science student, Brazil.\
-Looking for work in AI and optimization, with interest in forecasting for the financial market.
+Looking for internships in AI or software development.
 
 ### Projects
 
@@ -12,8 +12,17 @@ Includes a linear program (PuLP) for soybean and corn planting and a RAG over pu
 **[Vehicle Counting](https://github.com/uzoom333/contagem-veicular)**\
 Counts and classifies vehicles by approach in drone video, with a technical report (RF-DETR, Colab). 137 of 140 passages in the test video.
 
+**[Haru](https://harunaturais.com.br)**\
+Backend for a live e-commerce: shipping (Melhor Envio), payments (Mercado Pago) and login by e-mail code, on Cloudflare Workers/D1. NF-e integration in review.
+
 **[Metro Station Mathematical Modeling](https://github.com/uzoom333/metro-station-mathematical-modeling)**\
 Award-winning undergraduate modeling idea, later rebuilt as a simulation with differential equations and SciPy.
+
+**[Voice Agenda](https://github.com/uzoom333/agenda-voz)**\
+Phone web app that turns speech into dated tasks: Whisper transcription and Llama extraction on Cloudflare Workers AI, stored in D1.
+
+**[CS50P Math Tools](https://github.com/uzoom333/cs50p)**\
+Tested Python CLI, CS50P final project.
 
 **[Driver-to-Route Assignment](https://github.com/uzoom333/driver-route-assignment-optimization)**\
 Greedy vs. Hungarian algorithm for a bipartite assignment problem. University project.
@@ -21,12 +30,9 @@ Greedy vs. Hungarian algorithm for a bipartite assignment problem. University pr
 **[Scoreboard Simulator](https://github.com/uzoom333/scoreboard-simulator)**\
 Interactive visualization of the CDC 6600 Scoreboard algorithm.
 
-**[CS50P Math Tools](https://github.com/uzoom333/cs50p)**\
-Tested Python CLI, CS50P final project.
-
 ### Tools
 
-Python · NumPy · SciPy · PuLP · PyTorch · Java · Git · Linux
+Python · NumPy · SciPy · PuLP · PyTorch · TypeScript · Cloudflare Workers · Java · Git · Linux
 
 ### Contact
 
