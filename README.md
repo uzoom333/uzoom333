@@ -32,7 +32,7 @@ Interactive visualization of the CDC 6600 Scoreboard algorithm.
 
 ### Tools
 
-Python · NumPy · SciPy · PuLP · PyTorch · TypeScript · Cloudflare Workers · Java · Git · Linux
+Python · NumPy · SciPy · PuLP · PyTorch · OpenCV · ONNX · SQL · TypeScript · Cloudflare Workers · Java · Git · Linux
 
 ### Contact
 
