@@ -1,7 +1,7 @@
 ## Renato Morais
 
 Computer Science student, Brazil.\
-Looking for internships in AI or software development.
+Looking for internships in AI and optimization, with interest in forecasting for the financial market.
 
 ### Projects
 
